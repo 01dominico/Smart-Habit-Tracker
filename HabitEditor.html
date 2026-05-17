@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Habit Editor</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="editorial.js" defer></script>
+    </head>
+    <body>
+
+        <h1 class="Title Plum">What would you like to do?</h1>
+
+        <br>
+
+        <div class="Row">
+            <button class="Button Blue" id="AddHabitBtn">Add Habit</button>
+            <button class="Button Plum" id="DeleteHabitBtn">Delete Habit</button>
+        </div>
+        
+        <br>
+
+        <table class="Schedule" id="ScheduleTable">
+            <tr>
+                <th class="TimeHead">Time</th>
+                <th class="MonHead">Mon</th>
+                <th class="TueHead">Tue</th>
+                <th class="WedHead">Wed</th>
+                <th class="ThuHead">Thu</th>
+                <th class="FriHead">Fri</th>
+                <th class="SatHead">Sat</th>
+                <th class="SunHead">Sun</th>
+            </tr>
+        </table>
+        
+        <!-- Modal for adding habits -->
+        <div id="HabitModal" class="Modal hidden">
+            <div class="Step" id="step1">
+                <h2>Select Day</h2>
+                
+                <select id="Day">
+                    <option value="0">Mon</option>
+                    <option value="1">Tue</option>
+                    <option value="2">Wed</option>
+                    <option value="3">Thu</option>
+                    <option value="4">Fri</option>
+                    <option value="5">Sat</option>
+                    <option value="6">Sun</option>
+                </select>
+                <button id="next1">Next</button>
+            </div>
+            
+            <div class="Step hidden" id="step2">
+                <h2>Select Time</h2>
+
+                <input type="number" id="Start" placeholder="Start Hour (0-23)">
+                <input type="number" id="End" placeholder="End Hour (0-23)">
+                <button id="back1">Back</button>
+                <button id="next2">Next</button>
+            </div>
+            
+            <div class="Step hidden" id="step3">
+                <h2>Write down habit name</h2>
+                <input type="text" id="Name" placeholder="Enter habit name">
+                <button id="back2">Back</button>
+                <button id="finish">Finish</button>
+            </div>
+        </div>
+
+        <!-- Modal for deleting habits -->
+        <div id="DeleteModal" class="Modal hidden">
+            <div class="Step">
+                <h2>Select Date</h2>
+
+                <select id="DeleteDay">
+                    <option value="0">Mon</option>
+                    <option value="1">Tue</option>
+                    <option value="2">Wed</option>
+                    <option value="3">Thu</option>
+                    <option value="4">Fri</option>
+                    <option value="5">Sat</option>
+                    <option value="6">Sun</option>
+                </select>
+                
+                <input id="DeleteStart" type="number" placeholder="Start Hour (0-23)">
+                <input id="DeleteEnd" type="number" placeholder="End Hour (0-23)">
+                
+                <button id="confirmDelete">Delete</button>
+                <button id="cancelDelete">Cancel</button>
+            </div>
+        </div>
+
+        <br>
+        <a href="MainMenu.html" class="Link Home">Main Menu</a>
+    </body>
+</html> 

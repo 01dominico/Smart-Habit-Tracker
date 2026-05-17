@@ -1,0 +1,187 @@
+
+/* Title */
+.Title {
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+/* Background */
+body {
+    background-image: url("background.png");
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+    background-position: top;
+}
+
+/* Normal Text */
+.Normal {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Link */
+.Link {
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.Home {
+    color: cadetblue;
+    text-align: center;
+    display: block;
+}
+
+/* Button */
+.Button {
+    padding: 10px 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: bold;
+    font-size: 20px;
+    border: black solid 2px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Colors */
+.Blue {
+    color: cadetblue;
+}
+
+.Plum {
+    color: plum;
+}
+
+/* Row */
+.Row {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Schedule Table */
+.Schedule {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 2px;
+    text-align: center;
+}
+
+.Schedule th, .Schedule td {
+    border: 2px solid none;
+    border-radius: 7px;
+    padding: 8px;
+}
+
+/* Header row */
+.TimeHead {
+    background-color: darkgray;
+    color: black;
+    font-family: Comic Sans MS, Comic Sans, cursive
+}
+.MonHead { background-color: red; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.TueHead { background-color: orange; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.WedHead { background-color: yellow; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.ThuHead { background-color: green; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.FriHead { background-color: blue; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.SatHead { background-color: purple; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+.SunHead { background-color: violet; color: black; font-family: Comic Sans MS, Comic Sans, cursive}
+
+/* Time column */
+.TimeColumn {
+    background-color: lightgray;
+    font-weight: bold;
+    font-family: Andale Mono, monospace;
+    width: 80px;
+}
+
+/* Empty cells */
+.mon { background-color: none; }
+.tue { background-color: none; }
+.wed { background-color: none; }
+.thu { background-color: none; }
+.fri { background-color: none; }
+.sat { background-color: none; }
+.sun { background-color: none; }
+
+/* Filled habit cells */
+.mon-filled { background-color: rgba(255, 0, 0, 0.6); color: white; font-family:Andale Mono, monospace;}
+.tue-filled { background-color: rgba(255, 165, 0, 0.6); color: white; font-family:Andale Mono, monospace;}
+.wed-filled { background-color: rgba(255, 255, 0, 0.5); color: white; font-family:Andale Mono, monospace;}
+.thu-filled { background-color: rgba(0, 128, 0, 0.6); color: white; font-family:Andale Mono, monospace;}
+.fri-filled { background-color: rgba(0, 0, 255, 0.6); color: white; font-family:Andale Mono, monospace;}
+.sat-filled { background-color: rgba(128, 0, 128, 0.6); color: white; font-family:Andale Mono, monospace;}
+.sun-filled { background-color: rgba(238, 130, 238, 0.6); color: white; font-family:Andale Mono, monospace;}
+
+/* Add/Delete Pop-up */
+.Modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Step {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 250px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Progress Bar */
+.ProgressRow {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.ProgressBox {
+    width: 300px;
+    min-height: 300px;
+    padding: 15px;
+    background: whitesmoke;
+    border: 2px solid black;;
+    border-radius: 7px;
+}
+
+.ProgressBox h2 {
+    text-align: center;
+}
+
+.TaskItem {
+    padding: 8px;
+    margin: 5px 0;
+    background: none;
+    border-radius: 5px;
+}
+
+#progressBarContainer {
+    width: 80%;
+    height: 25px;
+    background: white;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: green;
+    transition: width 0.3s ease;
+}
